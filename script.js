@@ -37,3 +37,4 @@
                 typeWriter(nomeElement, textoOriginal, 150);
             }, 500);
         });
+
